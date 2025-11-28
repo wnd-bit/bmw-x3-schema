@@ -1,0 +1,63 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "BMW X3 Premium Gas Requirements",
+  "description": "Learn why the BMW X3 requires premium gasoline, how using regular fuel affects performance, and expert recommendations.",
+  "url": "https://yourwebsite.com/bmw-x3-premium-gas",
+  "mainEntity": [
+    {
+      "@type": "Product",
+      "name": "BMW X3",
+      "brand": {
+        "@type": "Brand",
+        "name": "BMW"
+      },
+      "description": "BMW X3 engines require premium unleaded gasoline (91+ octane). Using lower-octane fuel may reduce performance and cause engine knock.",
+      "image": [
+        "https://s3.amazonaws.com/bmwmedia.iconicweb.com/mediasite/libraryImages/P90555097_highRes__mid.jpg",
+        "https://s3.amazonaws.com/bmwmedia.iconicweb.com/mediasite/libraryImages/P90555117_highRes__mid.jpg"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does the BMW X3 require premium gas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, the BMW X3 requires premium unleaded gasoline (91+ octane). Using lower-octane fuel can cause engine knock, reduce performance, lower fuel economy, and lead to long-term engine damage if used frequently."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does using regular gas affect the turbo performance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Using regular fuel can exacerbate knocking in the X3’s turbo engines, reducing torque, horsepower, and fuel efficiency. Repeated use may accelerate wear on pistons and turbochargers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do BMW technicians recommend?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Technicians recommend always using premium fuel (91+ octane), refueling before long drives, scheduling regular engine checkups, and refilling with premium immediately if regular gas was used accidentally."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "BMW X3 Premium Gas Video",
+      "description": "A video overview showing why the BMW X3 requires premium gasoline.",
+      "thumbnailUrl": "https://images.app.ridemotive.com/1wld3n6ih4glqsg6ceo6m16ew9il",
+      "contentUrl": "https://images.app.ridemotive.com/1wld3n6ih4glqsg6ceo6m16ew9il",
+      "embedUrl": "https://images.app.ridemotive.com/1wld3n6ih4glqsg6ceo6m16ew9il",
+      "uploadDate": "2025-11-29T00:00:00+00:00",
+      "duration": "PT1M30S"
+    }
+  ]
+}
+</script>
